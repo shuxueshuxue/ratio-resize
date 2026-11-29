@@ -6,7 +6,7 @@
   ],
   "defaultLocale": "en-US",
   "version": "1.0.0",
-  "apiVersion": 67,
+  "apiVersion": 64,
   "entry": "main.html",
   "permissions": {
     "capabilities": [],
