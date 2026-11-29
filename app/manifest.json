@@ -5,7 +5,7 @@
     "desktop"
   ],
   "defaultLocale": "en-US",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "apiVersion": 64,
   "entry": "main.html",
   "permissions": {

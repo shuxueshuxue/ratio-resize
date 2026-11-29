@@ -43,6 +43,8 @@ function calculate() {
   }
   document.querySelector("#result-height").textContent = rounded + " px";
   document.querySelector("#dimensions").textContent = target + " × " + rounded + " px";
+  const scale = (target / width * 100).toLocaleString(undefined, { maximumFractionDigits: 2 });
+  document.querySelector("#scale").textContent = "Scale: " + scale + "% of original width";
   document.querySelector("#calculation").textContent =
     height + " × (" + target + " ÷ " + width + "), rounded to the nearest pixel.";
   feedback.textContent = rounded === 0

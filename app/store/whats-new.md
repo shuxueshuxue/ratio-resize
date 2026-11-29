@@ -1,1 +1,1 @@
-Calculate a proportional height, see the resulting dimensions, and get guidance when a dimension is missing or invalid.
+See the new width as a percentage of the original alongside the resized dimensions.

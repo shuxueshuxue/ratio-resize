@@ -1,6 +1,6 @@
 # Ratio Resize
 
-A small, local Gugu desktop App. Enter the original width and height plus a target width in pixels, then choose **Calculate height**. After the first calculation, the result updates as you type.
+A small, local Gugu desktop App. Enter the original width and height plus a target width in pixels, then choose **Calculate height**. The result also shows the new width as a percentage of the original. After the first calculation, the result updates as you type.
 
 Height = round(original height × target width ÷ original width).
 
