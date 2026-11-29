@@ -1,0 +1,1 @@
+Fit an image to a slide or page while keeping its proportions. Enter the original width and height, then the width you need. Ratio Resize shows the new height rounded to the nearest pixel and updates the result as you edit. All calculations run on your device.

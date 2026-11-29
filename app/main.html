@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ratio Resize</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+<main class="stack">
+  <header>
+    <h1>Ratio Resize</h1>
+    <p class="muted">Find the right height for your illustration. Keep its proportions on your slide.</p>
+  </header>
+  <form id="resize-form" class="stack" novalidate>
+    <fieldset class="stack">
+      <legend>Original size</legend>
+      <label for="original-width">Original width (px)</label>
+      <input id="original-width" name="original-width" type="text" inputmode="decimal" placeholder="e.g. 1440" autocomplete="off" spellcheck="false" aria-describedby="input-help feedback">
+      <label for="original-height">Original height (px)</label>
+      <input id="original-height" name="original-height" type="text" inputmode="decimal" placeholder="e.g. 900" autocomplete="off" spellcheck="false" aria-describedby="input-help feedback">
+    </fieldset>
+    <label for="target-width">Target width (px)</label>
+    <input id="target-width" name="target-width" type="text" inputmode="decimal" placeholder="e.g. 736" autocomplete="off" spellcheck="false" aria-describedby="input-help feedback">
+    <small id="input-help" class="muted">Enter positive numbers in pixels. Height is rounded to the nearest pixel.</small>
+    <div class="row">
+      <button type="submit" class="primary">Calculate height</button>
+      <button type="reset">Clear</button>
+    </div>
+  </form>
+  <p id="feedback" role="status" aria-live="polite">Enter the original width, original height, and target width.</p>
+  <section id="result" class="card stack" aria-label="Resized dimensions" hidden>
+    <span class="muted">Proportional height</span>
+    <h2 id="result-height"></h2>
+    <p id="dimensions"></p>
+    <small id="calculation" class="muted"></small>
+  </section>
+  <footer><small class="muted">Calculated on this device. No uploads or network access.</small></footer>
+</main>
+</body>
+</html>

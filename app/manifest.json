@@ -1,0 +1,33 @@
+{
+  "id": "ratio-resize",
+  "name": "Ratio Resize",
+  "platforms": [
+    "desktop"
+  ],
+  "defaultLocale": "en-US",
+  "version": "1.0.0",
+  "apiVersion": 67,
+  "entry": "main.html",
+  "permissions": {
+    "capabilities": [],
+    "network": []
+  },
+  "contributes": {
+    "tabs": [
+      {
+        "name": "main",
+        "title": "Ratio Resize",
+        "entry": "main.html"
+      }
+    ]
+  },
+  "subtitle": "Resize without distortion",
+  "engines": {
+    "gugu": ">=0.3.13"
+  },
+  "icon": "icon.png",
+  "categories": [
+    "productivity"
+  ],
+  "repository": "https://github.com/shuxueshuxue/ratio-resize"
+}
